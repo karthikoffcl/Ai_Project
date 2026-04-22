@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Sideseat — Share Rides, Save More</title>
+<link rel="stylesheet" href="styles.css"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo">🚗 Sideseat</a>
+    <div class="nav-links">
+      <a href="search.html">Search Rides</a>
+      <a href="offer.html">Offer a Ride</a>
+      <a href="login.html" class="btn btn-primary btn-sm">Login / Signup</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <h1>Share Rides,<br/>Save More.</h1>
+    <p>Sideseat connects you with verified travellers heading your way. Split costs, reduce emissions, make friends.</p>
+    <div class="hero-actions">
+      <a href="search.html" class="btn btn-light">🔍 Find a Ride</a>
+      <a href="offer.html" class="btn btn-outline-light">🚙 Offer a Ride</a>
+    </div>
+  </div>
+</header>
+
+<section class="search-section">
+  <div class="container">
+    <div class="card search-card">
+      <h2>Find your ride</h2>
+      <form id="searchForm" class="search-form">
+        <input type="text" name="from" placeholder="Leaving from" required/>
+        <input type="text" name="to" placeholder="Going to" required/>
+        <input type="date" name="date" required/>
+        <button type="submit" class="btn btn-primary">Search</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="features">
+  <div class="container">
+    <h2 class="section-title">Why Sideseat?</h2>
+    <div class="grid-3">
+      <div class="feature-card">
+        <div class="feature-icon">🌍</div>
+        <h3>Travel Anywhere</h3>
+        <p>Thousands of routes across India with verified drivers.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💸</div>
+        <h3>Save Money</h3>
+        <p>Split fuel and toll costs with co-passengers.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🛡️</div>
+        <h3>Safe Rides</h3>
+        <p>Verified profiles, ratings, and reviews for peace of mind.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-driver">
+  <div class="container cta-inner">
+    <div>
+      <h2>Got empty seats?</h2>
+      <p>Earn money by sharing your ride. Publish a trip in minutes.</p>
+    </div>
+    <a href="offer.html" class="btn btn-light">Offer a Ride</a>
+  </div>
+</section>
+
+<section class="routes">
+  <div class="container">
+    <h2 class="section-title">Popular Routes</h2>
+    <div class="grid-3" id="routesGrid"></div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="container">
+    <h2 class="section-title">What riders say</h2>
+    <div class="grid-3">
+      <div class="card"><p>"Saved 60% on my Delhi-Jaipur trip!"</p><strong>— Priya S.</strong></div>
+      <div class="card"><p>"Met amazing people and made new friends."</p><strong>— Rohit K.</strong></div>
+      <div class="card"><p>"Easy to book, drivers are verified."</p><strong>— Anita M.</strong></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 Sideseat — Ride smart. Travel together.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
